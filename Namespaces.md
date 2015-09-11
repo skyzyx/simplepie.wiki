@@ -3,7 +3,7 @@ use SimplePie\Adapter\Cache\(Doctrine|Psr6|...);
 use SimplePie\Adapter\Http\(Buzz|Guzzle5|Guzzle6|Requests|Zend|...);
 use SimplePie\Core\(Cacher|Logger|Merger|Parser|Querier|Serializer|...);
 use SimplePie\Event\(BeforeParse|AfterParse|BeforeChannel|AfterChannel|BeforeEntry|AfterEntry|EncounterNamespace|...);
-use SimplePie\Exception\(CacheException|HttpException|ParseException|...)
+use SimplePie\Exception\(CacheException|HttpException|ParseException|...);
 use SimplePie\Middleware\Format\(Atom10|RSS20|...);
 use SimplePie\Middleware\Sanitize\(DetectMissingNamespace|...);
 use SimplePie\Middleware\Spec\(CreativeCommons|DublinCore|OpenGraph|...);
