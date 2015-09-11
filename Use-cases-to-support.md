@@ -1,3 +1,5 @@
+## Explicitly SUPPORTED use-cases
+
 * [ ] Be lightweight, modern, memory-efficient, and really effin' fast.
 * [ ] Caching feeds from the network with Doctrine Cache and an HTTP library.
     * [ ] Making this a standalone piece that is cron-compatible.
@@ -18,3 +20,9 @@
     * [ ] `<A>` links to feeds on external servers ending in `.rss`, `.rdf`, `.xml` or `.atom`.
     * [ ] `<A>` links to feeds on external servers containing `rss`, `rdf`, `xml` or `atom`.
     * [ ] Try some guesses about common places for feeds (`index.xml`, `atom.xml`, etc.).
+
+## Explicitly UNSUPPORTED use-cases
+
+* People who only understand arrays and not objects.
+* Cheap shared hosting plans.
+* Versions of PHP which are EOL.
