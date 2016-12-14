@@ -1,4 +1,5 @@
-* Parse, _then_ cache.
+* Network cache first.
+* Additionally, Parse, _then_ cache.
     * Avoid network time.
     * Avoid re-parsing time.
     * Should we support caching to multiple formats?
