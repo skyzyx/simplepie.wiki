@@ -2,19 +2,15 @@
 * [ ] Embrace dependency injection.
     * [ ] Mocks for all injectable classes.
     * [ ] Injectable HTTP libraries using Adapters.
-        * [ ] Guzzle 6 adapter.
+        * [ ] PSR-7 adapter.
         * [ ] Guzzle 5 adapter.
-        * [ ] Requests adapter.
-        * [ ] Buzz adapter.
-        * [ ] Zend HTTP adapter.
-    * [ ] Injectable caching mechanisms using Doctrine Cache.
+    * [ ] Injectable caching mechanisms using PSR-6.
     * [ ] Injectable logging mechanisms using PSR-3.
     * [ ] Injectable filtering middleware.
-* [ ] Embrace event subscriptions.
-    * [ ] Support Symfony EventDispatcher-based event subscribers.
+        * [ ] See if [PSR-15 http-middleware](https://github.com/http-interop/http-middleware) fits the bill.
 * [ ] Fundamentally rewrite the core to address both speed and memory management issues.
     * [ ] Provide some kind of new internal storage model that leverages XPath queries, _temp_ streams and fast (de-)serialization.
     * [ ] Testing against Zend and HHVM engines.
 * [ ] Sugar
     * [ ] Support some kind of queriable interface.
-    * [ ] Support Pimple-based service providers.
+    * [ ] Support [PSR-11 container-interop](https://github.com/container-interop/container-interop) for a service container.
